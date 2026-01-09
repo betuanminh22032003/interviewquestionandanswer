@@ -19,6 +19,9 @@ Beginners focus on making APIs work. Seniors focus on making APIs maintainable, 
 
 ### REST Is About Resources, Not Actions
 
+<!--
+RPC_Style là viết tắt của "Remote Procedure Call Style". Đây là một kiểu thiết kế API trong đó các endpoint được đặt tên theo hành động (thường là động từ) giống như gọi hàm từ xa, thay vì tuân theo các quy ước RESTful (dựa trên tài nguyên).
+-->
 **Wrong (RPC-style):**
 ```
 POST /createUser
